@@ -1,0 +1,4 @@
+- [x] Create index.html with basic HTML structure for a music webpage
+- [x] Create style.css with basic styling for the music page
+- [x] Update index.html to include logo, navigation, instrument listings with variety of choices, buy options, and basic website elements
+- [x] Update style.css for improved layout, responsiveness, and styling for the instrument page
